@@ -6,21 +6,20 @@ public class DBConnection {
 
     public static Connection getConnection() {
 
-        Connection con = null;
-
         try {
-            con = DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/college",
-                "root",
-                "Admin@123"
-            );
+            String url = "jdbc:mysql://localhost:3306/college";
+            String username = "root";
+            String password = "Admin@123";
 
-            System.out.println("Database Connected");
+            Connection con = DriverManager.getConnection(url, username, password);
+
+            System.out.println("Database Connected Successfully");
+
+            return con;
 
         } catch (Exception e) {
-            System.out.println(e);
+            System.out.println("Database setup failed: " + e.getMessage());
+            return null;
         }
-
-        return con;
     }
 }

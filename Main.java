@@ -77,7 +77,7 @@ public class Main {
                         }
                         default -> System.out.println("Invalid menu choice.");
                     }
-                } catch (NumberFormatException | IllegalArgumentException e) {
+                } catch (IllegalArgumentException e) {
                     System.out.println("Invalid input. Please try again.");
                 } catch (SQLException e) {
                     System.out.println("Database error: " + e.getMessage());
