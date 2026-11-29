@@ -1,5 +1,4 @@
 package BankingSystem;
-
 public class Main {
 
     public static void main(String[] args) {
@@ -12,7 +11,7 @@ public class Main {
             102, "Rahul", 20000
         );
 
-        BankAccount dao = new BankAccountDAO();
+        BankAccountDAO dao = new BankAccountDAO();
 
         dao.insertAccount(s1, "Savings");
         dao.insertAccount(c1, "Current");
