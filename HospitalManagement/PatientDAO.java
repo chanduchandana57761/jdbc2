@@ -10,7 +10,7 @@ public class PatientDAO {
         con = DriverManager.getConnection(
             "jdbc:mysql://localhost:3306/hospitalDB",
             "root",
-            "your_password"
+            "Admin@123"
         );
     }
 
