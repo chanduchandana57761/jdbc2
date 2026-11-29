@@ -11,7 +11,7 @@ public class LibraryDAO {
         con = DriverManager.getConnection(
             "jdbc:mysql://localhost:3306/libraryDB",
             "root",
-            "your_password"
+            "Admin@123"
         );
     }
 
